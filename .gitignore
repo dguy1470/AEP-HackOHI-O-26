@@ -16,3 +16,6 @@ backend/.env
 # Local database (contains subscriber contact info — do not commit)
 *.db
 backend/concierge.db
+
+# Local raw GIS data (this project keeps it under data/)
+data/
